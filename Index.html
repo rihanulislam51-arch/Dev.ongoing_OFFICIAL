@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rihanul Islam | Official</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #090d16;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-image: radial-gradient(circle at top, #162447, #090d16 70%);
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 240, 255, 0.3);
+            border-radius: 16px;
+            padding: 30px 25px;
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
+            backdrop-filter: blur(10px);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(0, 240, 255, 0.15);
+            color: #00f0ff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            border: 1px solid rgba(0, 240, 255, 0.4);
+        }
+
+        h1 {
+            font-size: 26px;
+            margin-bottom: 12px;
+            background: linear-gradient(90deg, #00f0ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .dialogue {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #e2e8f0;
+            margin-bottom: 22px;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #00f0ff;
+            text-align: left;
+        }
+
+        .friends-section {
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .friends-section h2 {
+            font-size: 15px;
+            color: #00ff88;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .card h3 {
+            font-size: 16px;
+            color: #00f0ff;
+            margin-bottom: 4px;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #cbd5e1;
+            line-height: 1.4;
+        }
+
+        button {
+            margin-top: 10px;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #00f0ff, #00ff88);
+            color: #090d16;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        #secret-msg {
+            display: none;
+            margin-top: 15px;
+            padding: 12px;
+            background: rgba(0, 255, 136, 0.12);
+            border: 1px solid #00ff88;
+            border-radius: 10px;
+            color: #00ff88;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        .footer strong {
+            color: #ffffff;
+        }
+
+        .squad {
+            color: #ff4757;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 5px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="badge"> • Dev. | Rihanul Islam •</div>
+        <h1>Arnab & Dayal Dekh Le!</h1>
+
+        <div class="dialogue">
+            Ye Web mene banaya hai. Yekin kar ya na kar, ab tere pas koi bahana bhi nehi hai.
+        </div>
+
+        <div class="friends-section">
+            <h2>About the 2 Bhosodis</h2>
+            
+            <div class="card">
+                <h3>Arnab</h3>
+                <p>Tu BSDK!! Yekin kar ya na kar, ye mene hi bamaya hai. Tu to saka Sarbari ke baato me akar uska side le liya, ab dekh le proof.</p>
+            </div>
+
+            <div class="card">
+                <h3>Dayal</h3>
+                <p>Sarbari ka ladla, har bat PE tang arata hai or fekta bohot hai BSDK!!</p>
+            </div>
+        </div>
+
+        <button onclick="showProof()">Prove Karo! (Click Here)</button>
+        <div id="secret-msg">
+            100% Real! Developed from scratch by Rihanul Islam. Trip mai hu, yaha baith baith ke bana raha hu 😆</div>
+
+        <div class="footer">
+            Made with code by <strong>Rihanul Islam</strong> <br>Termux Ltd.
+            <span class="squad">BLESSS, Class - 8 Backbenchers</span>
+        </div>
+    </div>
+
+    <script>
+        function showProof() {
+            const msg = document.getElementById('secret-msg');
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>
